@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bot Test Formu - Kişisel Bilgiler</title>
+    <title>Bot Test Form - Personal Information</title>
     <style>
         * {
             margin: 0;
@@ -239,123 +239,123 @@
 <body>
     <div class="container">
         <div class="header">
-            <h1>🤖 Bot Test Formu</h1>
-            <p>Otomatik form doldurma botunuzu test edin</p>
-            <div class="bot-ready">✓ BOT TEST HAZIR</div>
+            <h1>🤖 Bot Test Form</h1>
+            <p>Test your automated form filling bot</p>
+            <div class="bot-ready">✓ BOT TEST READY</div>
         </div>
 
         <div class="form-card">
             <div class="form-header">
-                <h2>Kişisel Bilgi Formu</h2>
-                <p>Tüm alanlar botunuz tarafından doldurulacak</p>
+                <h2>Personal Information Form</h2>
+                <p>All fields will be filled by your bot</p>
             </div>
 
             <div class="form-info">
-                <h3>🎯 Bot Test Alanları</h3>
-                <p>Bu form, botunuzun dolduracağı tüm alan türlerini içerir: metin girişleri, tarih seçimleri ve açılır menüler.</p>
+                <h3>🎯 Bot Test Fields</h3>
+                <p>This form includes all field types your bot will fill: text inputs, date selections, and dropdown menus.</p>
             </div>
 
             <form id="personalInfoForm" action="#" method="POST">
                 <div class="form-grid">
-                    <!-- Ad -->
+                    <!-- First Name -->
                     <div class="form-group">
-                        <label for="firstName">Ad <span class="required">*</span></label>
+                        <label for="firstName">First Name <span class="required">*</span></label>
                         <div class="input-icon" data-icon="👤">
-                            <input type="text" id="firstName" name="firstName" required placeholder="Adınızı girin">
+                            <input type="text" id="firstName" name="firstName" required placeholder="Enter your first name">
                         </div>
                     </div>
 
-                    <!-- Soyad -->
+                    <!-- Last Name -->
                     <div class="form-group">
-                        <label for="lastName">Soyad <span class="required">*</span></label>
+                        <label for="lastName">Last Name <span class="required">*</span></label>
                         <div class="input-icon" data-icon="👤">
-                            <input type="text" id="lastName" name="lastName" required placeholder="Soyadınızı girin">
+                            <input type="text" id="lastName" name="lastName" required placeholder="Enter your last name">
                         </div>
                     </div>
 
-                    <!-- E-posta -->
+                    <!-- Email -->
                     <div class="form-group">
-                        <label for="email">E-posta <span class="required">*</span></label>
+                        <label for="email">Email <span class="required">*</span></label>
                         <div class="input-icon" data-icon="✉️">
-                            <input type="email" id="email" name="email" required placeholder="ornek@email.com">
+                            <input type="email" id="email" name="email" required placeholder="example@email.com">
                         </div>
                     </div>
 
-                    <!-- Telefon -->
+                    <!-- Phone -->
                     <div class="form-group">
-                        <label for="phone">Telefon Numarası <span class="required">*</span></label>
+                        <label for="phone">Phone Number <span class="required">*</span></label>
                         <div class="input-icon" data-icon="📱">
-                            <input type="tel" id="phone" name="phone" required placeholder="05XX XXX XX XX">
+                            <input type="tel" id="phone" name="phone" required placeholder="+1 XXX XXX XXXX">
                         </div>
                     </div>
 
-                    <!-- Doğum Tarihi -->
+                    <!-- Birth Date -->
                     <div class="form-group">
-                        <label for="birthDate">Doğum Tarihi <span class="required">*</span></label>
+                        <label for="birthDate">Birth Date <span class="required">*</span></label>
                         <div class="input-icon" data-icon="📅">
                             <input type="date" id="birthDate" name="birthDate" required>
                         </div>
                     </div>
 
-                    <!-- Cinsiyet -->
+                    <!-- Gender -->
                     <div class="form-group">
-                        <label for="gender">Cinsiyet <span class="required">*</span></label>
+                        <label for="gender">Gender <span class="required">*</span></label>
                         <select id="gender" name="gender" required>
-                            <option value="">Cinsiyet Seçin</option>
-                            <option value="erkek">Erkek</option>
-                            <option value="kadın">Kadın</option>
-                            <option value="belirtmek_istemiyorum">Belirtmek İstemiyorum</option>
+                            <option value="">Select Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="prefer_not_to_say">Prefer Not to Say</option>
                         </select>
                     </div>
 
-                    <!-- Uyruk -->
+                    <!-- Nationality -->
                     <div class="form-group">
-                        <label for="nationality">Uyruk <span class="required">*</span></label>
+                        <label for="nationality">Nationality <span class="required">*</span></label>
                         <select id="nationality" name="nationality" required>
-                            <option value="">Uyruğunuzu Seçin</option>
-                            <option value="tc">Türkiye Cumhuriyeti</option>
-                            <option value="usa">Amerika Birleşik Devletleri</option>
-                            <option value="uk">Birleşik Krallık</option>
-                            <option value="germany">Almanya</option>
-                            <option value="france">Fransa</option>
-                            <option value="italy">İtalya</option>
-                            <option value="spain">İspanya</option>
-                            <option value="netherlands">Hollanda</option>
-                            <option value="belgium">Belçika</option>
-                            <option value="canada">Kanada</option>
-                            <option value="australia">Avustralya</option>
-                            <option value="japan">Japonya</option>
-                            <option value="south_korea">Güney Kore</option>
-                            <option value="china">Çin</option>
-                            <option value="russia">Rusya</option>
-                            <option value="brazil">Brezilya</option>
-                            <option value="argentina">Arjantin</option>
-                            <option value="mexico">Meksika</option>
-                            <option value="saudi_arabia">Suudi Arabistan</option>
-                            <option value="uae">Birleşik Arap Emirlikleri</option>
-                            <option value="india">Hindistan</option>
+                            <option value="">Select Your Nationality</option>
+                            <option value="tr">Turkey</option>
+                            <option value="usa">United States of America</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="germany">Germany</option>
+                            <option value="france">France</option>
+                            <option value="italy">Italy</option>
+                            <option value="spain">Spain</option>
+                            <option value="netherlands">Netherlands</option>
+                            <option value="belgium">Belgium</option>
+                            <option value="canada">Canada</option>
+                            <option value="australia">Australia</option>
+                            <option value="japan">Japan</option>
+                            <option value="south_korea">South Korea</option>
+                            <option value="china">China</option>
+                            <option value="russia">Russia</option>
+                            <option value="brazil">Brazil</option>
+                            <option value="argentina">Argentina</option>
+                            <option value="mexico">Mexico</option>
+                            <option value="saudi_arabia">Saudi Arabia</option>
+                            <option value="uae">United Arab Emirates</option>
+                            <option value="india">India</option>
                             <option value="pakistan">Pakistan</option>
-                            <option value="iran">İran</option>
-                            <option value="iraq">Irak</option>
-                            <option value="syria">Suriye</option>
-                            <option value="egypt">Mısır</option>
-                            <option value="south_africa">Güney Afrika</option>
-                            <option value="nigeria">Nijerya</option>
-                            <option value="other">Diğer</option>
+                            <option value="iran">Iran</option>
+                            <option value="iraq">Iraq</option>
+                            <option value="syria">Syria</option>
+                            <option value="egypt">Egypt</option>
+                            <option value="south_africa">South Africa</option>
+                            <option value="nigeria">Nigeria</option>
+                            <option value="other">Other</option>
                         </select>
                     </div>
 
-                    <!-- Pasaport Numarası -->
+                    <!-- Passport Number -->
                     <div class="form-group">
-                        <label for="passportNumber">Pasaport Numarası <span class="required">*</span></label>
-                        <div class="input-icon" data-icon="📔">
+                        <label for="passportNumber">Passport Number <span class="required">*</span></label>
+                        <div class="input-icon" data-icon="🛂">
                             <input type="text" id="passportNumber" name="passportNumber" required placeholder="A12345678" pattern="[A-Z][0-9]{8}">
                         </div>
                     </div>
 
-                    <!-- Pasaport Bitiş Tarihi -->
+                    <!-- Passport Expiry -->
                     <div class="form-group">
-                        <label for="passportExpiry">Pasaport Bitiş Tarihi <span class="required">*</span></label>
+                        <label for="passportExpiry">Passport Expiry Date <span class="required">*</span></label>
                         <div class="input-icon" data-icon="📅">
                             <input type="date" id="passportExpiry" name="passportExpiry" required>
                         </div>
@@ -363,28 +363,28 @@
                 </div>
 
                 <button type="submit" class="submit-btn">
-                    🚀 Formu Gönder
+                    🚀 Submit Form
                 </button>
 
                 <div class="success-message" id="successMessage">
-                    ✅ Form başarıyla dolduruldu ve gönderildi!<br>
-                    <small>Botunuz tüm alanları başarıyla tamamladı.</small>
+                    ✅ Form successfully filled and submitted!<br>
+                    <small>Your bot has successfully completed all fields.</small>
                 </div>
             </form>
         </div>
 
-        <!-- Test Bilgileri -->
+        <!-- Test Information -->
         <div class="form-card">
             <div class="form-header">
-                <h2>🧪 Test Bilgileri</h2>
+                <h2>🧪 Test Information</h2>
             </div>
             <div class="form-info">
-                <h3>Botunuzun Test Etmesi Gereken Alanlar:</h3>
+                <h3>Fields Your Bot Should Test:</h3>
                 <ul style="margin-left: 20px; margin-top: 10px; color: #666;">
-                    <li><strong>Metin Alanları:</strong> Ad, Soyad, E-posta, Telefon, Pasaport Numarası</li>
-                    <li><strong>Tarih Alanları:</strong> Doğum Tarihi, Pasaport Bitiş Tarihi</li>
-                    <li><strong>Açılır Menüler:</strong> Cinsiyet (3 seçenek), Uyruk (25+ seçenek)</li>
-                    <li><strong>Validation:</strong> Tüm alanlar zorunlu, email ve tarih formatı kontrolü</li>
+                    <li><strong>Text Fields:</strong> First Name, Last Name, Email, Phone, Passport Number</li>
+                    <li><strong>Date Fields:</strong> Birth Date, Passport Expiry Date</li>
+                    <li><strong>Dropdown Menus:</strong> Gender (3 options), Nationality (25+ options)</li>
+                    <li><strong>Validation:</strong> All fields required, email and date format validation</li>
                 </ul>
             </div>
         </div>
@@ -395,32 +395,32 @@
         document.getElementById('personalInfoForm').addEventListener('submit', function(e) {
             e.preventDefault();
             
-            // Form verilerini topla
+            // Collect form data
             const formData = new FormData(this);
             const data = {};
             for (let [key, value] of formData.entries()) {
                 data[key] = value;
             }
             
-            // Konsola yazdır (bot test için)
+            // Log to console (for bot testing)
             console.log('Form Data:', data);
             
-            // Başarı mesajını göster
+            // Show success message
             document.getElementById('successMessage').style.display = 'block';
             
-            // 5 saniye sonra mesajı gizle
+            // Hide message after 5 seconds
             setTimeout(() => {
                 document.getElementById('successMessage').style.display = 'none';
             }, 5000);
             
-            // Sayfayı yukarı kaydır
+            // Scroll to top
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
 
-        // Pasaport bitiş tarihi için minimum tarih ayarla (bugünden sonra)
+        // Set minimum date for passport expiry (after today)
         document.getElementById('passportExpiry').min = new Date().toISOString().split('T')[0];
         
-        // Doğum tarihi için maximum tarih ayarla (bugünden önce)
+        // Set maximum date for birth date (before today)
         document.getElementById('birthDate').max = new Date().toISOString().split('T')[0];
 
         // Real-time validation feedback
@@ -435,7 +435,7 @@
             });
         });
 
-        // Form doldurulma durumunu takip et
+        // Track form completion status
         let filledFields = 0;
         inputs.forEach(input => {
             input.addEventListener('input', function() {
